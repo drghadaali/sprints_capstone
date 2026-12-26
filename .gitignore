@@ -1,0 +1,21 @@
+.venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pyc
+.pytest_cache/
+*.log
+# Private learner and client data
+data/sprints_learner_data*.csv
+data/client_discovery_call*.mp3
+data/client_kickoff_deck*.pptx
+
+# Generated local artifacts
+data/processed_embeddings.bin
+database/*.db
+
+# Local credentials and caches
+.env
+.env.*
+!.env.example
