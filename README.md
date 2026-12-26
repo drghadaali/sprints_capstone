@@ -260,3 +260,5 @@ Model checkpoints and generated data should be retained with their corresponding
 **Project:** Sprints AI-Powered Learner Success & Support Agent
 
 **Development Environment:** Python 3.11 and Visual Studio Code
+
+Dr Ghada Ali
